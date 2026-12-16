@@ -1,0 +1,59 @@
+
+LILA STUDIO - EXAMEN FINAL DE DESARROLLO WEB
+
+ARCHIVOS DEL PROYECTO
+---------------------
+
+1. index.html: contiene la estructura de la página.
+2. estilos.css: contiene el diseño, colores y estilos.
+3. app.js: contiene las funciones de JavaScript y jQuery.
+4. LEEME.txt: contiene las instrucciones del proyecto.
+
+COMO EJECUTAR LA PAGINA
+-----------------------
+
+1. Abrir Visual Studio Code.
+2. Seleccionar la carpeta del proyecto.
+3. Comprobar que los archivos estén en la misma carpeta.
+4. Abrir index.html con Live Server.
+5. La página se abrirá en el navegador.
+
+JQUERY
+------
+
+jQuery es una biblioteca de JavaScript que permite trabajar
+más fácilmente con los elementos de una página web.
+
+En este proyecto se utiliza para:
+
+- Abrir y cerrar el inicio de sesión.
+- Validar el usuario y la contraseña.
+- Filtrar los productos.
+- Agregar productos al carrito.
+- Realizar animaciones y desplazamientos.
+
+JQuery se carga desde internet en el archivo index.html.
+
+BOOTSTRAP
+---------
+
+Se utiliza Bootstrap para el menú adaptable y el carrusel
+de cinco imágenes.
+
+DATOS PARA INICIAR SESION
+-------------------------
+
+Usuario: admin
+Clave: 123456
+
+IMPORTANTE
+----------
+
+Se necesita conexión a internet para cargar las imágenes,
+jQuery, Bootstrap y las fuentes externas.
+
+El enlace de WhatsApp tiene un número de ejemplo.
+Se debe cambiar por el número correspondiente.
+
+El inicio de sesión es una demostración académica.
+No utiliza una base de datos.
